@@ -29,6 +29,8 @@ bev/model/fusion-v5.pt
 bev/model/light_head_kenney.pt
 ```
 
+`bev/model/bev-v5mix.pt` is kept as the latest LiDAR initializer for reproducing front-fusion training.
+
 The checkpoints are project artifacts. Their training datasets are not included in this repository. Keep datasets outside Git and pass their directories to the training scripts.
 
 ## Quick start
