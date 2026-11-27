@@ -4,6 +4,16 @@ Camera–LiDAR BEV perception and local driving-policy research code extracted f
 
 This repository is a **secondary development based on the JevPilot autonomous-driving project** by Standard Agents. The released code keeps the project’s BEV/front-fusion training work, evaluation tools, inference service, trained checkpoints, and independent LiDAR geometry PoC. The JEV simulator and the unfinished Reality View pipeline are deliberately excluded.
 
+## Preview
+
+The screenshot shows the sensor-fusion view with navigation, BEV, camera, and LiDAR panels.
+
+![BEV sensor-fusion overview](docs/overview.png)
+
+The animated overview cycles through the closed-loop view, the BEV representation, and the LiDAR point cloud.
+
+![BEV and LiDAR perception overview](docs/perception-overview.gif)
+
 ## Contents
 
 - `bev/` contains the shared preprocessing/model definitions, BEV and front-fusion training code, evaluation scripts, HTTP inference service, and checkpoints.
