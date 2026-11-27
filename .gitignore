@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+data/
+out/
+logs/
+*.log
+.env
+.env.*
+!.env.example

@@ -1,0 +1,73 @@
+{
+ "data": "trainval",
+ "labels": [
+  "red",
+  "amber",
+  "green"
+ ],
+ "train_seeds": [
+  9101,
+  9102,
+  9103,
+  9104,
+  9105,
+  9106
+ ],
+ "test_seeds": [
+  9201,
+  9202
+ ],
+ "count": 3840,
+ "crop": 32,
+ "params": 32451,
+ "acc": 1.0,
+ "baseline_acc": 0.362,
+ "cross_red_green": 0,
+ "per_class": {
+  "red": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "n": 128
+  },
+  "amber": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "n": 128
+  },
+  "green": {
+   "precision": 1.0,
+   "recall": 1.0,
+   "f1": 1.0,
+   "n": 128
+  }
+ },
+ "by_diam": {
+  "<5px": {
+   "n": 192,
+   "acc": 1.0
+  },
+  "5-8px": {
+   "n": 192,
+   "acc": 1.0
+  }
+ },
+ "confusion": [
+  [
+   128,
+   0,
+   0
+  ],
+  [
+   0,
+   128,
+   0
+  ],
+  [
+   0,
+   0,
+   128
+  ]
+ ]
+}

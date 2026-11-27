@@ -1,0 +1,186 @@
+{
+ "test_natural": {
+  "frames": 8,
+  "miou": 0.1401,
+  "iou": {
+   "free": 0.8627,
+   "vehicle": 0.0,
+   "motorcycle": 0.0,
+   "pedestrian": 0.0,
+   "lane_line": 0.0008,
+   "traffic_light": 0.0,
+   "structure": 0.2569,
+   "vegetation": 0.0
+  },
+  "hallucination_rate": 0.99966,
+  "hallucination_rate_occ": 3e-05,
+  "hallucination_rate_any": 0.99966,
+  "masked_px": 336444,
+  "occupancy": {
+   "confusion": [
+    [
+     99560,
+     225
+    ],
+    [
+     2673,
+     85276
+    ]
+   ],
+   "observed_px": 187734,
+   "free": {
+    "tp": 99560,
+    "fp": 225,
+    "fn": 2673,
+    "iou": 0.9717,
+    "precision": 0.9977,
+    "recall": 0.9739,
+    "gt_px": 102233
+   },
+   "occupied": {
+    "tp": 85276,
+    "fp": 2673,
+    "fn": 225,
+    "iou": 0.9671,
+    "precision": 0.9696,
+    "recall": 0.9974,
+    "gt_px": 85501
+   },
+   "miou": 0.9694
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 3,
+    "pred_objects": 0
+   },
+   "motorcycle": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 3,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 3,
+    "pred_objects": 0
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 0
+   }
+  },
+  "vehicle_object": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 3,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "gt_objects": 3,
+   "pred_objects": 0
+  }
+ },
+ "test_traffic": {
+  "frames": 8,
+  "miou": 0.1248,
+  "iou": {
+   "free": 0.8637,
+   "vehicle": 0.0,
+   "motorcycle": 0.0,
+   "pedestrian": 0.0,
+   "lane_line": 0.0021,
+   "traffic_light": 0.0,
+   "structure": 0.1144,
+   "vegetation": 0.0182
+  },
+  "hallucination_rate": 0.99542,
+  "hallucination_rate_occ": 4e-05,
+  "hallucination_rate_any": 0.99542,
+  "masked_px": 218545,
+  "occupancy": {
+   "confusion": [
+    [
+     184830,
+     171
+    ],
+    [
+     4263,
+     116246
+    ]
+   ],
+   "observed_px": 305510,
+   "free": {
+    "tp": 184830,
+    "fp": 171,
+    "fn": 4263,
+    "iou": 0.9766,
+    "precision": 0.9991,
+    "recall": 0.9775,
+    "gt_px": 189093
+   },
+   "occupied": {
+    "tp": 116246,
+    "fp": 4263,
+    "fn": 171,
+    "iou": 0.9633,
+    "precision": 0.9646,
+    "recall": 0.9985,
+    "gt_px": 116417
+   },
+   "miou": 0.9699
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 8,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 8,
+    "pred_objects": 0
+   },
+   "motorcycle": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 4,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 4,
+    "pred_objects": 0
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 3,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 3
+   }
+  },
+  "vehicle_object": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 8,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "gt_objects": 8,
+   "pred_objects": 0
+  }
+ }
+}

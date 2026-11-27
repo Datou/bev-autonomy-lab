@@ -1,0 +1,71 @@
+{
+ "data": "lights_head3",
+ "labels": [
+  "red",
+  "amber",
+  "green"
+ ],
+ "train_seeds": [
+  9001,
+  9002
+ ],
+ "test_seeds": [
+  9003,
+  9004,
+  9005,
+  9006
+ ],
+ "count": 12915,
+ "crop": 32,
+ "params": 32451,
+ "acc": 0.9965,
+ "baseline_acc": 0.5164,
+ "cross_red_green": 9,
+ "per_class": {
+  "red": {
+   "precision": 1.0,
+   "recall": 0.9948,
+   "f1": 0.9974,
+   "n": 2877
+  },
+  "amber": {
+   "precision": 0.9958,
+   "recall": 0.9969,
+   "f1": 0.9964,
+   "n": 2877
+  },
+  "green": {
+   "precision": 0.9938,
+   "recall": 0.9979,
+   "f1": 0.9958,
+   "n": 2877
+  }
+ },
+ "by_diam": {
+  "<5px": {
+   "n": 3456,
+   "acc": 0.9948
+  },
+  "5-8px": {
+   "n": 5175,
+   "acc": 0.9977
+  }
+ },
+ "confusion": [
+  [
+   2862,
+   6,
+   9
+  ],
+  [
+   0,
+   2868,
+   9
+  ],
+  [
+   0,
+   6,
+   2871
+  ]
+ ]
+}

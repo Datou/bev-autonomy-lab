@@ -1,0 +1,12 @@
+[
+  "masked",
+  "free",
+  "vehicle",
+  "motorcycle",
+  "pedestrian",
+  "lane_dashed",
+  "lane_solid",
+  "traffic_light",
+  "structure",
+  "vegetation"
+]

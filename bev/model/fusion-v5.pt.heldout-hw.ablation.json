@@ -1,0 +1,1178 @@
+[
+ {
+  "mode": "lidar",
+  "skew_cells": 0,
+  "skew_lidar": 0,
+  "shift_cam": 0,
+  "late": false,
+  "frames": 88,
+  "miou": 0.3896,
+  "iou": {
+   "free": 0.9662,
+   "vehicle": 0.6687,
+   "motorcycle": 0.2816,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.09,
+   "lane_solid": 0.2721,
+   "traffic_light": 0.3844,
+   "structure": 0.6263,
+   "vegetation": 0.217
+  },
+  "hallucination_rate": 0.37431,
+  "hallucination_rate_occ": 0.0,
+  "hallucination_rate_any": 0.37431,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5503449,
+     1097
+    ],
+    [
+     502,
+     20423
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5503449,
+    "fp": 1097,
+    "fn": 502,
+    "iou": 0.9997,
+    "precision": 0.9998,
+    "recall": 0.9999,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 20423,
+    "fp": 502,
+    "fn": 1097,
+    "iou": 0.9274,
+    "precision": 0.976,
+    "recall": 0.949,
+    "gt_px": 21520
+   },
+   "miou": 0.9636
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 204,
+    "fp": 50,
+    "fn": 23,
+    "precision": 0.8031,
+    "recall": 0.8987,
+    "f1": 0.8482,
+    "gt_objects": 227,
+    "pred_objects": 254
+   },
+   "motorcycle": {
+    "tp": 22,
+    "fp": 37,
+    "fn": 0,
+    "precision": 0.3729,
+    "recall": 1.0,
+    "f1": 0.5432,
+    "gt_objects": 22,
+    "pred_objects": 59
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 100,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 100
+   }
+  },
+  "vehicle_object": {
+   "tp": 204,
+   "fp": 50,
+   "fn": 23,
+   "precision": 0.8031,
+   "recall": 0.8987,
+   "f1": 0.8482,
+   "gt_objects": 227,
+   "pred_objects": 254
+  }
+ },
+ {
+  "mode": "camera",
+  "skew_cells": 0,
+  "skew_lidar": 0,
+  "shift_cam": 0,
+  "late": false,
+  "frames": 88,
+  "miou": 0.1081,
+  "iou": {
+   "free": 0.9646,
+   "vehicle": 0.0017,
+   "motorcycle": 0.0016,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.0026,
+   "lane_solid": 0.0025,
+   "traffic_light": 0.0,
+   "structure": 0.0,
+   "vegetation": 0.0002
+  },
+  "hallucination_rate": 0.00173,
+  "hallucination_rate_occ": 0.0,
+  "hallucination_rate_any": 0.0,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     0,
+     0
+    ],
+    [
+     0,
+     0
+    ]
+   ],
+   "observed_px": 0,
+   "free": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "iou": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "gt_px": 0
+   },
+   "occupied": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "iou": 0.0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "gt_px": 0
+   },
+   "miou": 0.0
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 0,
+    "fp": 0,
+    "fn": 227,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 227,
+    "pred_objects": 0
+   },
+   "motorcycle": {
+    "tp": 0,
+    "fp": 2,
+    "fn": 22,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 22,
+    "pred_objects": 2
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 46,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 46
+   }
+  },
+  "vehicle_object": {
+   "tp": 0,
+   "fp": 0,
+   "fn": 227,
+   "precision": 0.0,
+   "recall": 0.0,
+   "f1": 0.0,
+   "gt_objects": 227,
+   "pred_objects": 0
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 0,
+  "skew_lidar": 0,
+  "shift_cam": 0,
+  "late": false,
+  "frames": 88,
+  "miou": 0.3765,
+  "iou": {
+   "free": 0.9607,
+   "vehicle": 0.6778,
+   "motorcycle": 0.2551,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.119,
+   "lane_solid": 0.2811,
+   "traffic_light": 0.3237,
+   "structure": 0.5177,
+   "vegetation": 0.2537
+  },
+  "hallucination_rate": 0.39347,
+  "hallucination_rate_occ": 0.0,
+  "hallucination_rate_any": 0.39347,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5503143,
+     83
+    ],
+    [
+     808,
+     21437
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5503143,
+    "fp": 83,
+    "fn": 808,
+    "iou": 0.9998,
+    "precision": 1.0,
+    "recall": 0.9999,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 21437,
+    "fp": 808,
+    "fn": 83,
+    "iou": 0.9601,
+    "precision": 0.9637,
+    "recall": 0.9961,
+    "gt_px": 21520
+   },
+   "miou": 0.98
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 202,
+    "fp": 49,
+    "fn": 25,
+    "precision": 0.8048,
+    "recall": 0.8899,
+    "f1": 0.8452,
+    "gt_objects": 227,
+    "pred_objects": 251
+   },
+   "motorcycle": {
+    "tp": 22,
+    "fp": 47,
+    "fn": 0,
+    "precision": 0.3188,
+    "recall": 1.0,
+    "f1": 0.4835,
+    "gt_objects": 22,
+    "pred_objects": 69
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 53,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 53
+   }
+  },
+  "vehicle_object": {
+   "tp": 202,
+   "fp": 49,
+   "fn": 25,
+   "precision": 0.8048,
+   "recall": 0.8899,
+   "f1": 0.8452,
+   "gt_objects": 227,
+   "pred_objects": 251
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 0,
+  "skew_lidar": 0,
+  "shift_cam": 0,
+  "late": true,
+  "frames": 88,
+  "miou": 0.3462,
+  "iou": {
+   "free": 0.9629,
+   "vehicle": 0.6598,
+   "motorcycle": 0.1873,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.0877,
+   "lane_solid": 0.2667,
+   "traffic_light": 0.3245,
+   "structure": 0.578,
+   "vegetation": 0.0488
+  },
+  "hallucination_rate": 0.37503,
+  "hallucination_rate_occ": 0.0,
+  "hallucination_rate_any": 0.37503,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5503143,
+     83
+    ],
+    [
+     808,
+     21437
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5503143,
+    "fp": 83,
+    "fn": 808,
+    "iou": 0.9998,
+    "precision": 1.0,
+    "recall": 0.9999,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 21437,
+    "fp": 808,
+    "fn": 83,
+    "iou": 0.9601,
+    "precision": 0.9637,
+    "recall": 0.9961,
+    "gt_px": 21520
+   },
+   "miou": 0.98
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 204,
+    "fp": 50,
+    "fn": 23,
+    "precision": 0.8031,
+    "recall": 0.8987,
+    "f1": 0.8482,
+    "gt_objects": 227,
+    "pred_objects": 254
+   },
+   "motorcycle": {
+    "tp": 22,
+    "fp": 38,
+    "fn": 0,
+    "precision": 0.3667,
+    "recall": 1.0,
+    "f1": 0.5366,
+    "gt_objects": 22,
+    "pred_objects": 60
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 146,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 146
+   }
+  },
+  "vehicle_object": {
+   "tp": 204,
+   "fp": 50,
+   "fn": 23,
+   "precision": 0.8031,
+   "recall": 0.8987,
+   "f1": 0.8482,
+   "gt_objects": 227,
+   "pred_objects": 254
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 2,
+  "skew_lidar": 0,
+  "shift_cam": 0,
+  "late": false,
+  "frames": 88,
+  "miou": 0.3766,
+  "iou": {
+   "free": 0.9607,
+   "vehicle": 0.6776,
+   "motorcycle": 0.2555,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.1182,
+   "lane_solid": 0.2813,
+   "traffic_light": 0.3246,
+   "structure": 0.5181,
+   "vegetation": 0.2537
+  },
+  "hallucination_rate": 0.39353,
+  "hallucination_rate_occ": 0.0,
+  "hallucination_rate_any": 0.39353,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5503154,
+     80
+    ],
+    [
+     797,
+     21440
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5503154,
+    "fp": 80,
+    "fn": 797,
+    "iou": 0.9998,
+    "precision": 1.0,
+    "recall": 0.9999,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 21440,
+    "fp": 797,
+    "fn": 80,
+    "iou": 0.9607,
+    "precision": 0.9642,
+    "recall": 0.9963,
+    "gt_px": 21520
+   },
+   "miou": 0.9803
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 202,
+    "fp": 49,
+    "fn": 25,
+    "precision": 0.8048,
+    "recall": 0.8899,
+    "f1": 0.8452,
+    "gt_objects": 227,
+    "pred_objects": 251
+   },
+   "motorcycle": {
+    "tp": 22,
+    "fp": 47,
+    "fn": 0,
+    "precision": 0.3188,
+    "recall": 1.0,
+    "f1": 0.4835,
+    "gt_objects": 22,
+    "pred_objects": 69
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 51,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 51
+   }
+  },
+  "vehicle_object": {
+   "tp": 202,
+   "fp": 49,
+   "fn": 25,
+   "precision": 0.8048,
+   "recall": 0.8899,
+   "f1": 0.8452,
+   "gt_objects": 227,
+   "pred_objects": 251
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 6,
+  "skew_lidar": 0,
+  "shift_cam": 0,
+  "late": false,
+  "frames": 88,
+  "miou": 0.3765,
+  "iou": {
+   "free": 0.9607,
+   "vehicle": 0.6779,
+   "motorcycle": 0.2549,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.1179,
+   "lane_solid": 0.2808,
+   "traffic_light": 0.3245,
+   "structure": 0.518,
+   "vegetation": 0.2541
+  },
+  "hallucination_rate": 0.39372,
+  "hallucination_rate_occ": 0.0,
+  "hallucination_rate_any": 0.39372,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5503126,
+     73
+    ],
+    [
+     825,
+     21447
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5503126,
+    "fp": 73,
+    "fn": 825,
+    "iou": 0.9998,
+    "precision": 1.0,
+    "recall": 0.9999,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 21447,
+    "fp": 825,
+    "fn": 73,
+    "iou": 0.9598,
+    "precision": 0.963,
+    "recall": 0.9966,
+    "gt_px": 21520
+   },
+   "miou": 0.9798
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 202,
+    "fp": 49,
+    "fn": 25,
+    "precision": 0.8048,
+    "recall": 0.8899,
+    "f1": 0.8452,
+    "gt_objects": 227,
+    "pred_objects": 251
+   },
+   "motorcycle": {
+    "tp": 22,
+    "fp": 48,
+    "fn": 0,
+    "precision": 0.3143,
+    "recall": 1.0,
+    "f1": 0.4783,
+    "gt_objects": 22,
+    "pred_objects": 70
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 53,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 53
+   }
+  },
+  "vehicle_object": {
+   "tp": 202,
+   "fp": 49,
+   "fn": 25,
+   "precision": 0.8048,
+   "recall": 0.8899,
+   "f1": 0.8452,
+   "gt_objects": 227,
+   "pred_objects": 251
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 0,
+  "skew_lidar": 2,
+  "shift_cam": 0,
+  "late": false,
+  "frames": 88,
+  "miou": 0.3313,
+  "iou": {
+   "free": 0.9595,
+   "vehicle": 0.6151,
+   "motorcycle": 0.2166,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.1126,
+   "lane_solid": 0.2729,
+   "traffic_light": 0.1309,
+   "structure": 0.4817,
+   "vegetation": 0.1921
+  },
+  "hallucination_rate": 0.39075,
+  "hallucination_rate_occ": 3e-05,
+  "hallucination_rate_any": 0.39075,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5493042,
+     10505
+    ],
+    [
+     10909,
+     11015
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5493042,
+    "fp": 10505,
+    "fn": 10909,
+    "iou": 0.9961,
+    "precision": 0.9981,
+    "recall": 0.998,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 11015,
+    "fp": 10909,
+    "fn": 10505,
+    "iou": 0.3397,
+    "precision": 0.5024,
+    "recall": 0.5118,
+    "gt_px": 21520
+   },
+   "miou": 0.6679
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 201,
+    "fp": 47,
+    "fn": 26,
+    "precision": 0.8105,
+    "recall": 0.8855,
+    "f1": 0.8463,
+    "gt_objects": 227,
+    "pred_objects": 248
+   },
+   "motorcycle": {
+    "tp": 20,
+    "fp": 48,
+    "fn": 2,
+    "precision": 0.2941,
+    "recall": 0.9091,
+    "f1": 0.4444,
+    "gt_objects": 22,
+    "pred_objects": 68
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 45,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 45
+   }
+  },
+  "vehicle_object": {
+   "tp": 201,
+   "fp": 47,
+   "fn": 26,
+   "precision": 0.8105,
+   "recall": 0.8855,
+   "f1": 0.8463,
+   "gt_objects": 227,
+   "pred_objects": 248
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 0,
+  "skew_lidar": 6,
+  "shift_cam": 0,
+  "late": false,
+  "frames": 88,
+  "miou": 0.2584,
+  "iou": {
+   "free": 0.9568,
+   "vehicle": 0.4538,
+   "motorcycle": 0.1092,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.1099,
+   "lane_solid": 0.2602,
+   "traffic_light": 0.0,
+   "structure": 0.4083,
+   "vegetation": 0.0277
+  },
+  "hallucination_rate": 0.36981,
+  "hallucination_rate_occ": 2e-05,
+  "hallucination_rate_any": 0.36981,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5489737,
+     14262
+    ],
+    [
+     14214,
+     7258
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5489737,
+    "fp": 14262,
+    "fn": 14214,
+    "iou": 0.9948,
+    "precision": 0.9974,
+    "recall": 0.9974,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 7258,
+    "fp": 14214,
+    "fn": 14262,
+    "iou": 0.2031,
+    "precision": 0.338,
+    "recall": 0.3373,
+    "gt_px": 21520
+   },
+   "miou": 0.599
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 182,
+    "fp": 81,
+    "fn": 45,
+    "precision": 0.692,
+    "recall": 0.8018,
+    "f1": 0.7429,
+    "gt_objects": 227,
+    "pred_objects": 263
+   },
+   "motorcycle": {
+    "tp": 3,
+    "fp": 63,
+    "fn": 19,
+    "precision": 0.0455,
+    "recall": 0.1364,
+    "f1": 0.0682,
+    "gt_objects": 22,
+    "pred_objects": 66
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 54,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 54
+   }
+  },
+  "vehicle_object": {
+   "tp": 182,
+   "fp": 81,
+   "fn": 45,
+   "precision": 0.692,
+   "recall": 0.8018,
+   "f1": 0.7429,
+   "gt_objects": 227,
+   "pred_objects": 263
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 0,
+  "skew_lidar": 12,
+  "shift_cam": 0,
+  "late": false,
+  "frames": 88,
+  "miou": 0.2057,
+  "iou": {
+   "free": 0.9526,
+   "vehicle": 0.2558,
+   "motorcycle": 0.0079,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.1092,
+   "lane_solid": 0.2415,
+   "traffic_light": 0.0,
+   "structure": 0.2841,
+   "vegetation": 0.0
+  },
+  "hallucination_rate": 0.35481,
+  "hallucination_rate_occ": 2e-05,
+  "hallucination_rate_any": 0.35481,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5488507,
+     15956
+    ],
+    [
+     15444,
+     5564
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5488507,
+    "fp": 15956,
+    "fn": 15444,
+    "iou": 0.9943,
+    "precision": 0.9971,
+    "recall": 0.9972,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 5564,
+    "fp": 15444,
+    "fn": 15956,
+    "iou": 0.1505,
+    "precision": 0.2649,
+    "recall": 0.2586,
+    "gt_px": 21520
+   },
+   "miou": 0.5724
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 72,
+    "fp": 201,
+    "fn": 155,
+    "precision": 0.2637,
+    "recall": 0.3172,
+    "f1": 0.288,
+    "gt_objects": 227,
+    "pred_objects": 273
+   },
+   "motorcycle": {
+    "tp": 0,
+    "fp": 65,
+    "fn": 22,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 22,
+    "pred_objects": 65
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 53,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 53
+   }
+  },
+  "vehicle_object": {
+   "tp": 72,
+   "fp": 201,
+   "fn": 155,
+   "precision": 0.2637,
+   "recall": 0.3172,
+   "f1": 0.288,
+   "gt_objects": 227,
+   "pred_objects": 273
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 0,
+  "skew_lidar": 6,
+  "shift_cam": 0,
+  "late": true,
+  "frames": 88,
+  "miou": 0.2523,
+  "iou": {
+   "free": 0.9591,
+   "vehicle": 0.4482,
+   "motorcycle": 0.0869,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.0841,
+   "lane_solid": 0.2437,
+   "traffic_light": 0.0,
+   "structure": 0.4421,
+   "vegetation": 0.007
+  },
+  "hallucination_rate": 0.35723,
+  "hallucination_rate_occ": 2e-05,
+  "hallucination_rate_any": 0.35723,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5489737,
+     14262
+    ],
+    [
+     14214,
+     7258
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5489737,
+    "fp": 14262,
+    "fn": 14214,
+    "iou": 0.9948,
+    "precision": 0.9974,
+    "recall": 0.9974,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 7258,
+    "fp": 14214,
+    "fn": 14262,
+    "iou": 0.2031,
+    "precision": 0.338,
+    "recall": 0.3373,
+    "gt_px": 21520
+   },
+   "miou": 0.599
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 183,
+    "fp": 84,
+    "fn": 44,
+    "precision": 0.6854,
+    "recall": 0.8062,
+    "f1": 0.7409,
+    "gt_objects": 227,
+    "pred_objects": 267
+   },
+   "motorcycle": {
+    "tp": 3,
+    "fp": 59,
+    "fn": 19,
+    "precision": 0.0484,
+    "recall": 0.1364,
+    "f1": 0.0714,
+    "gt_objects": 22,
+    "pred_objects": 62
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 147,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 147
+   }
+  },
+  "vehicle_object": {
+   "tp": 183,
+   "fp": 84,
+   "fn": 44,
+   "precision": 0.6854,
+   "recall": 0.8062,
+   "f1": 0.7409,
+   "gt_objects": 227,
+   "pred_objects": 267
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 0,
+  "skew_lidar": 0,
+  "shift_cam": 2,
+  "late": false,
+  "frames": 88,
+  "miou": 0.3754,
+  "iou": {
+   "free": 0.9606,
+   "vehicle": 0.6776,
+   "motorcycle": 0.2549,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.1118,
+   "lane_solid": 0.2791,
+   "traffic_light": 0.323,
+   "structure": 0.518,
+   "vegetation": 0.2537
+  },
+  "hallucination_rate": 0.3934,
+  "hallucination_rate_occ": 0.0,
+  "hallucination_rate_any": 0.3934,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5503142,
+     82
+    ],
+    [
+     809,
+     21438
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5503142,
+    "fp": 82,
+    "fn": 809,
+    "iou": 0.9998,
+    "precision": 1.0,
+    "recall": 0.9999,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 21438,
+    "fp": 809,
+    "fn": 82,
+    "iou": 0.9601,
+    "precision": 0.9636,
+    "recall": 0.9962,
+    "gt_px": 21520
+   },
+   "miou": 0.98
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 202,
+    "fp": 49,
+    "fn": 25,
+    "precision": 0.8048,
+    "recall": 0.8899,
+    "f1": 0.8452,
+    "gt_objects": 227,
+    "pred_objects": 251
+   },
+   "motorcycle": {
+    "tp": 22,
+    "fp": 47,
+    "fn": 0,
+    "precision": 0.3188,
+    "recall": 1.0,
+    "f1": 0.4835,
+    "gt_objects": 22,
+    "pred_objects": 69
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 53,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 53
+   }
+  },
+  "vehicle_object": {
+   "tp": 202,
+   "fp": 49,
+   "fn": 25,
+   "precision": 0.8048,
+   "recall": 0.8899,
+   "f1": 0.8452,
+   "gt_objects": 227,
+   "pred_objects": 251
+  }
+ },
+ {
+  "mode": "front",
+  "skew_cells": 0,
+  "skew_lidar": 0,
+  "shift_cam": 4,
+  "late": false,
+  "frames": 88,
+  "miou": 0.3753,
+  "iou": {
+   "free": 0.9606,
+   "vehicle": 0.6778,
+   "motorcycle": 0.2548,
+   "pedestrian": 0.0,
+   "lane_dashed": 0.1101,
+   "lane_solid": 0.2788,
+   "traffic_light": 0.3237,
+   "structure": 0.5179,
+   "vegetation": 0.2539
+  },
+  "hallucination_rate": 0.39353,
+  "hallucination_rate_occ": 0.0,
+  "hallucination_rate_any": 0.39353,
+  "masked_px": 239258,
+  "occupancy": {
+   "confusion": [
+    [
+     5503139,
+     82
+    ],
+    [
+     812,
+     21438
+    ]
+   ],
+   "observed_px": 5525471,
+   "free": {
+    "tp": 5503139,
+    "fp": 82,
+    "fn": 812,
+    "iou": 0.9998,
+    "precision": 1.0,
+    "recall": 0.9999,
+    "gt_px": 5503951
+   },
+   "occupied": {
+    "tp": 21438,
+    "fp": 812,
+    "fn": 82,
+    "iou": 0.96,
+    "precision": 0.9635,
+    "recall": 0.9962,
+    "gt_px": 21520
+   },
+   "miou": 0.9799
+  },
+  "objects": {
+   "vehicle": {
+    "tp": 202,
+    "fp": 49,
+    "fn": 25,
+    "precision": 0.8048,
+    "recall": 0.8899,
+    "f1": 0.8452,
+    "gt_objects": 227,
+    "pred_objects": 251
+   },
+   "motorcycle": {
+    "tp": 22,
+    "fp": 46,
+    "fn": 0,
+    "precision": 0.3235,
+    "recall": 1.0,
+    "f1": 0.4889,
+    "gt_objects": 22,
+    "pred_objects": 68
+   },
+   "pedestrian": {
+    "tp": 0,
+    "fp": 53,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0,
+    "f1": 0.0,
+    "gt_objects": 0,
+    "pred_objects": 53
+   }
+  },
+  "vehicle_object": {
+   "tp": 202,
+   "fp": 49,
+   "fn": 25,
+   "precision": 0.8048,
+   "recall": 0.8899,
+   "f1": 0.8452,
+   "gt_objects": 227,
+   "pred_objects": 251
+  }
+ }
+]
