@@ -6,7 +6,7 @@ This repository is a **secondary development based on the JevPilot autonomous-dr
 
 ## Preview
 
-The screenshot shows the sensor-fusion view with navigation, BEV, camera, and LiDAR panels.
+The screenshot shows the current sensor-fusion view with the navigation summary inside the NAVI panel, nearby traffic, and a red traffic light.
 
 ![BEV sensor-fusion overview](docs/overview.png)
 
@@ -22,7 +22,7 @@ The animated overview cycles through the closed-loop view, the BEV representatio
 
 ## Checkpoints
 
-The `bev/model/` directory includes the trained BEV, front-fusion, and traffic-light checkpoints together with their evaluation metadata. The primary online pair is:
+The `bev/model/` directory keeps the latest training/runtime checkpoints together with their evaluation metadata. The primary online pair is:
 
 ```text
 bev/model/fusion-v5.pt
