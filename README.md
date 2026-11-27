@@ -1,4 +1,4 @@
-# JEV BEV Autonomy
+# BEV Autonomy Lab
 
 Camera–LiDAR BEV perception and local driving-policy research code extracted from the Brilliant course project.
 
@@ -44,3 +44,4 @@ The perception and policy code was developed as a secondary development based on
 This release is a research and teaching stack for sensor fusion and local policy learning. It does not provide a complete vehicle-control product, a safety case, or a finished Reality View implementation. The simulator-bound data-capture and closed-loop harness files were left out with the simulator.
 
 Training data, generated logs, and intermediate artifacts are intentionally excluded. The released checkpoints reproduce the recorded model configurations, while full retraining requires compatible datasets and a CUDA-capable PyTorch environment.
+
