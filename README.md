@@ -47,6 +47,16 @@ python bev-serve.py
 
 The service accepts the documented `/bev2` and `/light` local HTTP protocols. Training and evaluation entry points are `train-bev.py`, `train-fusion.py`, `train-light.py`, `eval-bev.py`, and `eval-light.py`.
 
+## BEV service check
+
+The BEV panel requires the local inference service to be running. Verify the checkpoint and CUDA device before connecting a client:
+
+```powershell
+Invoke-WebRequest http://127.0.0.1:8765/health | Select-Object -ExpandProperty Content
+```
+
+The response should report `ckpt: model/fusion-v5.pt`, `dev: cuda`, `has_camera: true`, and `bev_disabled: null`. A blank BEV panel means the client cannot reach the service or the service rejected the frame.
+
 ## Provenance
 
 The perception and policy code was developed as a secondary development based on JevPilot. The upstream project is available at [standardagents/jevpilot](https://github.com/standardagents/jevpilot). This repository does not include the upstream simulator or its external decision service. See `UPSTREAM.md` for the audited upstream reference and the scope of the extraction.
